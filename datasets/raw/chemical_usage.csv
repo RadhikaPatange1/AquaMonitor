@@ -1,0 +1,501 @@
+usage_id,chemical_name,quantity,unit,timestamp
+CHM-00001,Aluminum Sulfate (Alum),66.53,kg,2026-09-29T01:18:05Z
+CHM-00002,Sodium Hypochlorite,16.71,kg,07-09-2026 10:43
+CHM-00003,Polyaluminum Chloride,189.06,kg,2026-09-30T13:38:01Z
+CHM-00004,Sodium Hydroxide,40.46,kg,2026-09-29T00:40:10Z
+CHM-00005,Flocculant Polymer,29.74,kg,2026-09-22T20:14:40Z
+CHM-00006,Aluminum Sulfate (Alum),20.33,kg,2026-09-18T16:22:33Z
+CHM-00007,Sodium Hypochlorite,79.98,L,28-09-2026 18:37
+CHM-00008,Polyaluminum Chloride,61.42,L,2026-09-06T06:45:24Z
+CHM-00009,Sodium Hydroxide,225.27,kg,09/28/2026 11:17 PM
+CHM-00010,Flocculant Polymer,3291.7,g,2026-09-16T03:04:08Z
+CHM-00011,Aluminum Sulfate (Alum),227.1,kg,2026-09-24T16:13:11Z
+CHM-00012,Sodium Hypochlorite,237.83,L,12-09-2026 00:45
+CHM-00013,Polyaluminum Chloride,192.61,L,2026-09-20T00:09:57Z
+CHM-00014,Sodium Hydroxide,133.09,kg,09/28/2026 01:55 AM
+CHM-00015,Flocculant Polymer,103.76,kg,2026-09-29T18:08:15Z
+CHM-00016,Aluminum Sulfate (Alum),111.37,kg,10-09-2026 19:21
+CHM-00017,Sodium Hypochlorite,160.12,L,2026-09-08T03:59:30Z
+CHM-00018,Polyaluminum Chloride,32.95,kg,2026-09-28T03:01:29Z
+CHM-00019,Sodium Hydroxide,62.56,L,2026-09-09T05:34:32Z
+CHM-00020,Flocculant Polymer,61.44,kg,2026-09-24T17:38:52Z
+CHM-00021,Aluminum Sulfate (Alum),109.32,L,05-09-2026 23:33
+CHM-00022,Sodium Hypochlorite,129.86,L,2026-09-16T22:38:59Z
+CHM-00023,Polyaluminum Chloride,98.0,kg,09/09/2026 10:44 AM
+CHM-00024,Sodium Hydroxide,114.43,kg,2026-09-09 09:53:26
+CHM-00025,Flocculant Polymer,3917.7,g,2026-09-15T06:38:59Z
+CHM-00026,Aluminum Sulfate (Alum),14.13,L,2026-09-16T02:20:50Z
+CHM-00027,Sodium Hypochlorite,42.58,L,2026-09-27T21:11:46Z
+CHM-00028,Polyaluminum Chloride,142.98,kg,2026-09-10T23:53:38Z
+CHM-00029,Sodium Hydroxide,76.77,kg,2026-09-18 00:19:17
+CHM-00030,Flocculant Polymer,109.67,kg,2026-09-24T10:32:21Z
+CHM-00031,Aluminum Sulfate (Alum),53.48,kg,2026-09-20T02:34:05Z
+CHM-00032,Sodium Hypochlorite,137.62,kg,14-09-2026 13:57
+CHM-00033,Polyaluminum Chloride,196.38,L,2026-09-08T22:59:43Z
+CHM-00034,Sodium Hydroxide,72.25,kg,2026-09-12T09:53:28Z
+CHM-00035,Flocculant Polymer,4278.5,g,2026-09-01 04:05:20
+CHM-00036,Aluminum Sulfate (Alum),178.81,kg,09/27/2026 07:33 PM
+CHM-00037,Sodium Hypochlorite,129.7,kg,2026-09-06T00:28:28Z
+CHM-00038,Polyaluminum Chloride,108.46,kg,2026-09-14T05:21:55Z
+CHM-00039,Sodium Hydroxide,105.18,kg,2026-09-27T17:38:49Z
+CHM-00040,Flocculant Polymer,117.28,kg,09/29/2026 03:39 AM
+CHM-00041,Aluminum Sulfate (Alum),50.64,kg,2026-09-26 15:53:50
+CHM-00042,Sodium Hypochlorite,207.86,L,2026-09-05 04:22:48
+CHM-00043,Polyaluminum Chloride,201.84,kg,2026-09-11 14:40:41
+CHM-00044,Sodium Hydroxide,110.71,kg,2026-09-06T23:45:43Z
+CHM-00045,Flocculant Polymer,4496.5,g,2026-09-03T08:29:33Z
+CHM-00046,Aluminum Sulfate (Alum),146.03,kg,2026-09-19T16:04:39Z
+CHM-00047,Sodium Hypochlorite,121.66,L,2026-09-26T06:06:06Z
+CHM-00048,Polyaluminum Chloride,150.04,kg,2026-09-08T11:10:24Z
+CHM-00049,Sodium Hydroxide,181.22,kg,2026-09-22T08:49:15Z
+CHM-00050,Flocculant Polymer,,kg,2026-09-22T09:08:35Z
+CHM-00051,Aluminum Sulfate (Alum),23.63,kg,2026-09-12T13:25:08Z
+CHM-00052,Sodium Hypochlorite,21.34,L,09/14/2026 10:20 PM
+CHM-00053,Polyaluminum Chloride,30.31,kg,09/03/2026 01:19 PM
+CHM-00054,Sodium Hydroxide,119.09,L,2026-09-11T16:45:23Z
+CHM-00055,Flocculant Polymer,75.79,kg,2026-09-14T19:30:28Z
+CHM-00056,Aluminum Sulfate (Alum),199.08,kg,2026-09-28T18:22:44Z
+CHM-00057,Sodium Hypochlorite,24.51,L,2026-09-13 22:19:54
+CHM-00058,Polyaluminum Chloride,80.83,kg,2026-09-20T03:23:35Z
+CHM-00059,Sodium Hydroxide,179.46,kg,2026-09-17T05:59:23Z
+CHM-00060,Flocculant Polymer,2990.4,g,05-09-2026 23:48
+CHM-00061,Aluminum Sulfate (Alum),72.12,L,09/14/2026 02:54 AM
+CHM-00062,Sodium Hypochlorite,38.32,kg,2026-09-08T11:30:03Z
+CHM-00063,Polyaluminum Chloride,58.81,kg,09/24/2026 11:15 PM
+CHM-00064,Sodium Hydroxide,47.78,kg,2026-09-24 17:45:31
+CHM-00065,Flocculant Polymer,150.66,kg,25-09-2026 06:23
+CHM-00066,Aluminum Sulfate (Alum),174.53,L,2026-09-19T17:24:01Z
+CHM-00067,Sodium Hypochlorite,231.81,L,2026-09-26T22:33:59Z
+CHM-00068,Polyaluminum Chloride,163.56,kg,2026-09-08T09:52:27Z
+CHM-00069,Sodium Hydroxide,58.87,kg,2026-09-17T13:20:18Z
+CHM-00070,Flocculant Polymer,2759.6,g,2026-09-07T01:20:20Z
+CHM-00071,Aluminum Sulfate (Alum),45.71,kg,2026-09-14T07:34:02Z
+CHM-00072,Sodium Hypochlorite,21.58,kg,2026-09-11 23:54:38
+CHM-00073,Polyaluminum Chloride,63.97,kg,12-09-2026 15:02
+CHM-00074,Sodium Hydroxide,170.55,kg,2026-09-08T09:43:54Z
+CHM-00075,Flocculant Polymer,127.26,kg,2026-09-21T01:34:47Z
+CHM-00076,Aluminum Sulfate (Alum),28.5,kg,2026-09-04 09:32:20
+CHM-00077,Sodium Hypochlorite,179.06,L,2026-09-15 20:56:25
+CHM-00078,Polyaluminum Chloride,,kg,09/04/2026 12:03 AM
+CHM-00079,Sodium Hydroxide,122.06,kg,2026-09-07T08:40:56Z
+CHM-00080,Flocculant Polymer,113.26,kg,09/30/2026 11:44 PM
+CHM-00081,Aluminum Sulfate (Alum),19.38,kg,09/10/2026 12:58 AM
+CHM-00082,Sodium Hypochlorite,193.56,L,2026-09-25T19:04:37Z
+CHM-00083,Polyaluminum Chloride,55.39,kg,2026-09-05 21:59:12
+CHM-00084,Sodium Hydroxide,116.06,kg,2026-09-08T02:32:09Z
+CHM-00085,Flocculant Polymer,182.4,kg,2026-09-05 12:17:11
+CHM-00086,Aluminum Sulfate (Alum),72.37,kg,2026-09-17T03:54:18Z
+CHM-00087,Sodium Hypochlorite,49.98,kg,2026-09-19T11:15:24Z
+CHM-00088,Polyaluminum Chloride,60.54,kg,2026-09-07T04:00:31Z
+CHM-00089,Sodium Hydroxide,83.93,kg,2026-09-15T23:31:30Z
+CHM-00090,Flocculant Polymer,61.57,kg,2026-09-02T16:33:08Z
+CHM-00091,Aluminum Sulfate (Alum),208.0,kg,2026-09-03 02:30:31
+CHM-00092,Sodium Hypochlorite,239.92,L,2026-09-07T00:25:21Z
+CHM-00093,Polyaluminum Chloride,83.73,kg,09/19/2026 07:10 PM
+CHM-00094,Sodium Hydroxide,38.46,kg,2026-09-12T19:27:09Z
+CHM-00095,Flocculant Polymer,192.98,kg,2026-09-15T06:34:26Z
+CHM-00096,Aluminum Sulfate (Alum),122.39,L,2026-09-03 17:07:04
+CHM-00097,Sodium Hypochlorite,56.14,L,2026-09-27T20:33:26Z
+CHM-00098,Polyaluminum Chloride,222.07,kg,2026-09-15T20:51:15Z
+CHM-00099,Sodium Hydroxide,40.7,L,09/04/2026 07:38 AM
+CHM-00100,Flocculant Polymer,180.33,kg,2026-09-24T10:33:39Z
+CHM-00101,Aluminum Sulfate (Alum),166.02,kg,2026-09-02T18:34:52Z
+CHM-00102,Sodium Hypochlorite,124.75,L,2026-09-29T04:24:13Z
+CHM-00103,Polyaluminum Chloride,108.68,kg,06-09-2026 23:39
+CHM-00104,Sodium Hydroxide,118.35,kg,2026-09-04T10:28:17Z
+CHM-00105,Flocculant Polymer,36.88,kg,2026-09-24T06:17:50Z
+CHM-00106,Aluminum Sulfate (Alum),112.25,L,2026-09-01T06:27:36Z
+CHM-00107,Sodium Hypochlorite,113.32,kg,2026-09-29T21:16:47Z
+CHM-00108,Polyaluminum Chloride,70.26,kg,2026-09-23T00:28:35Z
+CHM-00109,Sodium Hydroxide,76.8,kg,2026-09-09T03:33:53Z
+CHM-00110,Flocculant Polymer,150.87,kg,2026-09-16T05:28:57Z
+CHM-00111,Aluminum Sulfate (Alum),139.69,kg,2026-09-15T23:16:42Z
+CHM-00112,Sodium Hypochlorite,22.07,L,2026-09-12T23:59:22Z
+CHM-00113,Polyaluminum Chloride,34.29,kg,2026-09-11T02:55:48Z
+CHM-00114,Sodium Hydroxide,190.33,kg,2026-09-25T11:05:20Z
+CHM-00115,Flocculant Polymer,99.95,kg,2026-09-13T04:04:30Z
+CHM-00116,Aluminum Sulfate (Alum),133.08,kg,09/03/2026 03:54 AM
+CHM-00117,Sodium Hypochlorite,234.6,L,2026-09-15T13:05:09Z
+CHM-00118,Polyaluminum Chloride,16.94,kg,2026-09-04T11:38:57Z
+CHM-00119,Sodium Hydroxide,,kg,2026-09-19 00:44:45
+CHM-00120,Flocculant Polymer,-15.0,kg,2026-09-24 21:48:12
+CHM-00121,Aluminum Sulfate (Alum),214.99,kg,15-09-2026 04:05
+CHM-00122,Sodium Hypochlorite,136.72,L,2026-09-18T22:26:53Z
+CHM-00123,Polyaluminum Chloride,42.45,kg,2026-09-04 22:27:03
+CHM-00124,Sodium Hydroxide,201.8,kg,2026-09-04 23:38:04
+CHM-00125,Flocculant Polymer,76.95,kg,2026-09-26T03:48:58Z
+CHM-00126,Aluminum Sulfate (Alum),143.73,kg,2026-09-14T18:53:18Z
+CHM-00127,Sodium Hypochlorite,188.58,L,2026-09-21T20:41:02Z
+CHM-00128,Polyaluminum Chloride,232.15,kg,2026-09-14T15:00:19Z
+CHM-00129,Sodium Hydroxide,227.72,L,2026-09-30T05:28:26Z
+CHM-00130,Flocculant Polymer,24.38,kg,2026-09-24T21:44:47Z
+CHM-00131,Aluminum Sulfate (Alum),35.65,kg,2026-09-13T00:32:20Z
+CHM-00132,Sodium Hypochlorite,236.52,L,2026-09-16T01:06:15Z
+CHM-00133,Polyaluminum Chloride,150.4,kg,23-09-2026 04:01
+CHM-00134,Sodium Hydroxide,46.24,kg,2026-09-26T19:22:09Z
+CHM-00135,Flocculant Polymer,64.47,kg,2026-09-26 16:17:14
+CHM-00136,Aluminum Sulfate (Alum),159.5,kg,2026-09-04T17:20:50Z
+CHM-00137,Sodium Hypochlorite,225.75,L,2026-09-05T03:31:06Z
+CHM-00138,Polyaluminum Chloride,12.98,kg,2026-09-05 14:52:54
+CHM-00139,Sodium Hydroxide,44.81,L,2026-09-29T19:56:39Z
+CHM-00140,Flocculant Polymer,43.82,kg,2026-09-03T01:05:17Z
+CHM-00141,Aluminum Sulfate (Alum),132.59,L,2026-09-29T05:05:57Z
+CHM-00142,Sodium Hypochlorite,153.26,kg,2026-09-26T06:01:40Z
+CHM-00143,Polyaluminum Chloride,38.97,kg,09/21/2026 05:26 AM
+CHM-00144,Sodium Hydroxide,197.1,kg,2026-09-08T13:36:00Z
+CHM-00145,Flocculant Polymer,110.8,kg,17-09-2026 17:25
+CHM-00146,Aluminum Sulfate (Alum),195.23,kg,2026-09-24 00:43:30
+CHM-00147,Sodium Hypochlorite,148.15,kg,2026-09-27T18:18:05Z
+CHM-00148,Polyaluminum Chloride,14.39,kg,2026-09-01T18:48:19Z
+CHM-00149,Sodium Hydroxide,115.14,kg,2026-09-09T06:15:43Z
+CHM-00150,Flocculant Polymer,58.82,kg,2026-09-14 07:45:21
+CHM-00151,Aluminum Sulfate (Alum),196.15,kg,2026-09-20T23:45:38Z
+CHM-00152,Sodium Hypochlorite,130.56,L,14-09-2026 09:11
+CHM-00153,Polyaluminum Chloride,23.94,kg,2026-09-02T19:29:05Z
+CHM-00154,Sodium Hydroxide,189.28,kg,27-09-2026 06:46
+CHM-00155,Flocculant Polymer,72.55,kg,2026-09-29T12:17:24Z
+CHM-00156,Aluminum Sulfate (Alum),181.28,kg,2026-09-01 10:42:22
+CHM-00157,Sodium Hypochlorite,112.56,L,2026-09-25T18:23:53Z
+CHM-00158,Polyaluminum Chloride,103.74,kg,2026-09-14T22:25:23Z
+CHM-00159,Sodium Hydroxide,,L,09/13/2026 12:01 PM
+CHM-00160,Flocculant Polymer,87.07,kg,2026-09-12T03:21:07Z
+CHM-00161,Aluminum Sulfate (Alum),166.66,kg,2026-09-18T08:58:31Z
+CHM-00162,Sodium Hypochlorite,219.42,L,2026-09-05T13:18:46Z
+CHM-00163,Polyaluminum Chloride,-15.0,kg,09/04/2026 05:28 PM
+CHM-00164,Sodium Hydroxide,203.39,kg,2026-09-06T04:07:58Z
+CHM-00165,Flocculant Polymer,14.08,kg,09/20/2026 06:48 PM
+CHM-00166,Aluminum Sulfate (Alum),20.12,kg,2026-09-09T13:19:27Z
+CHM-00167,Sodium Hypochlorite,33.11,kg,2026-09-28T03:08:20Z
+CHM-00168,Polyaluminum Chloride,48.12,kg,09/23/2026 05:37 PM
+CHM-00169,Sodium Hydroxide,141.9,kg,2026-09-02T02:48:01Z
+CHM-00170,Flocculant Polymer,209.2,kg,09/19/2026 12:25 AM
+CHM-00171,Aluminum Sulfate (Alum),13.93,kg,2026-09-28 03:31:55
+CHM-00172,Sodium Hypochlorite,183.37,L,08-09-2026 13:38
+CHM-00173,Polyaluminum Chloride,68.05,L,2026-09-16T06:47:41Z
+CHM-00174,Sodium Hydroxide,170.65,kg,29-09-2026 10:06
+CHM-00175,Flocculant Polymer,17.87,kg,2026-09-12T05:21:53Z
+CHM-00176,Aluminum Sulfate (Alum),32.49,kg,2026-09-28T12:33:45Z
+CHM-00177,Sodium Hypochlorite,182.33,kg,2026-09-08T07:46:19Z
+CHM-00178,Polyaluminum Chloride,162.63,kg,2026-09-25 03:28:55
+CHM-00179,Sodium Hydroxide,75.5,kg,2026-09-16 07:47:15
+CHM-00180,Flocculant Polymer,214.48,kg,2026-09-28T22:41:07Z
+CHM-00181,Aluminum Sulfate (Alum),121.33,kg,2026-09-09 15:38:28
+CHM-00182,Sodium Hypochlorite,157.08,L,09/17/2026 09:45 AM
+CHM-00183,Polyaluminum Chloride,42.95,L,2026-09-03T11:53:02Z
+CHM-00184,Sodium Hydroxide,45.98,kg,2026-09-30 19:04:27
+CHM-00185,Flocculant Polymer,216.92,kg,09/09/2026 04:28 AM
+CHM-00186,Aluminum Sulfate (Alum),139.05,kg,2026-09-27T03:52:23Z
+CHM-00187,Sodium Hypochlorite,115.61,L,2026-09-01T20:51:12Z
+CHM-00188,Polyaluminum Chloride,,L,2026-09-29T08:48:27Z
+CHM-00189,Sodium Hydroxide,29.95,kg,2026-09-10 02:26:46
+CHM-00190,Flocculant Polymer,,kg,2026-09-18T16:34:22Z
+CHM-00191,Aluminum Sulfate (Alum),36.6,kg,2026-09-27T10:06:01Z
+CHM-00192,Sodium Hypochlorite,-15.0,L,09/07/2026 07:20 PM
+CHM-00193,Polyaluminum Chloride,114.55,L,2026-09-28T23:28:19Z
+CHM-00194,Sodium Hydroxide,159.74,kg,2026-09-15T00:05:29Z
+CHM-00195,Flocculant Polymer,3137.0,g,2026-09-07T07:12:51Z
+CHM-00196,Aluminum Sulfate (Alum),139.17,kg,2026-09-09T10:28:53Z
+CHM-00197,Sodium Hypochlorite,123.35,L,2026-09-24T12:14:14Z
+CHM-00198,Polyaluminum Chloride,69.2,L,2026-09-15T08:06:52Z
+CHM-00199,Sodium Hydroxide,115.38,L,2026-09-14T00:39:12Z
+CHM-00200,Flocculant Polymer,191.38,kg,09/20/2026 12:59 AM
+CHM-00201,Aluminum Sulfate (Alum),209.05,kg,2026-09-29T02:26:08Z
+CHM-00202,Sodium Hypochlorite,170.38,kg,2026-09-24T05:54:02Z
+CHM-00203,Polyaluminum Chloride,197.03,kg,2026-09-17T15:52:06Z
+CHM-00204,Sodium Hydroxide,33.82,kg,09/06/2026 06:33 PM
+CHM-00205,Flocculant Polymer,121.44,kg,2026-09-19T18:26:29Z
+CHM-00206,Aluminum Sulfate (Alum),129.65,L,09/11/2026 02:18 AM
+CHM-00207,Sodium Hypochlorite,119.2,kg,2026-09-27T03:11:19Z
+CHM-00208,Polyaluminum Chloride,69.01,kg,2026-09-04T04:12:16Z
+CHM-00209,Sodium Hydroxide,106.69,kg,2026-09-02 06:21:08
+CHM-00210,Flocculant Polymer,1057.9,g,2026-09-11T10:49:53Z
+CHM-00211,Aluminum Sulfate (Alum),122.66,kg,2026-09-12T09:01:59Z
+CHM-00212,Sodium Hypochlorite,42.33,L,2026-09-07T15:24:43Z
+CHM-00213,Polyaluminum Chloride,191.99,kg,2026-09-15T15:21:50Z
+CHM-00214,Sodium Hydroxide,199.09,kg,2026-09-01T08:23:04Z
+CHM-00215,Flocculant Polymer,1183.8,g,2026-09-15T15:33:31Z
+CHM-00216,Aluminum Sulfate (Alum),13.97,kg,30-09-2026 20:44
+CHM-00217,Sodium Hypochlorite,81.56,L,2026-09-15T07:12:42Z
+CHM-00218,Polyaluminum Chloride,147.91,L,2026-09-28T11:48:14Z
+CHM-00219,Sodium Hydroxide,85.69,kg,2026-09-22T06:16:20Z
+CHM-00220,Flocculant Polymer,68.37,kg,2026-09-03T10:10:25Z
+CHM-00221,Aluminum Sulfate (Alum),186.16,L,2026-09-22T19:47:50Z
+CHM-00222,Sodium Hypochlorite,193.84,L,2026-09-24T21:36:20Z
+CHM-00223,Polyaluminum Chloride,118.59,kg,2026-09-21T08:16:18Z
+CHM-00224,Sodium Hydroxide,168.52,kg,2026-09-25T21:52:05Z
+CHM-00225,Flocculant Polymer,45.47,kg,2026-09-23T09:22:20Z
+CHM-00226,Aluminum Sulfate (Alum),133.4,kg,2026-09-29T11:22:09Z
+CHM-00227,Sodium Hypochlorite,45.54,L,2026-09-01T18:36:28Z
+CHM-00228,Polyaluminum Chloride,184.24,kg,2026-09-05 08:55:48
+CHM-00229,Sodium Hydroxide,225.84,kg,2026-09-25 06:38:31
+CHM-00230,Flocculant Polymer,196.13,kg,2026-09-16T16:28:08Z
+CHM-00231,Aluminum Sulfate (Alum),165.68,kg,2026-09-01 10:37:02
+CHM-00232,Sodium Hypochlorite,88.28,kg,2026-09-24 22:53:44
+CHM-00233,Polyaluminum Chloride,201.9,kg,2026-09-09T13:20:26Z
+CHM-00234,Sodium Hydroxide,60.3,L,05-09-2026 18:21
+CHM-00235,Flocculant Polymer,183.67,kg,2026-09-29T00:58:03Z
+CHM-00236,Aluminum Sulfate (Alum),219.98,kg,2026-09-22T11:54:15Z
+CHM-00237,Sodium Hypochlorite,148.52,L,2026-09-26T18:36:34Z
+CHM-00238,Polyaluminum Chloride,15.19,kg,09/05/2026 09:20 PM
+CHM-00239,Sodium Hydroxide,107.96,kg,2026-09-16T17:59:11Z
+CHM-00240,Flocculant Polymer,29.06,kg,21-09-2026 07:00
+CHM-00241,Aluminum Sulfate (Alum),193.16,kg,2026-09-04T03:18:41Z
+CHM-00242,Sodium Hypochlorite,174.41,kg,2026-09-22T00:18:57Z
+CHM-00243,Polyaluminum Chloride,,kg,2026-09-12T02:15:05Z
+CHM-00244,Sodium Hydroxide,53.21,kg,2026-09-05T16:07:38Z
+CHM-00245,Flocculant Polymer,4496.4,g,09/19/2026 06:23 AM
+CHM-00246,Aluminum Sulfate (Alum),117.45,kg,2026-09-20 03:14:41
+CHM-00247,Sodium Hypochlorite,-15.0,L,2026-09-26T20:26:22Z
+CHM-00248,Polyaluminum Chloride,167.14,kg,2026-09-21 05:58:08
+CHM-00249,Sodium Hydroxide,60.95,kg,2026-09-13T07:27:26Z
+CHM-00250,Flocculant Polymer,2587.1,g,2026-09-22T20:30:10Z
+CHM-00251,Aluminum Sulfate (Alum),230.08,kg,2026-09-30 05:44:40
+CHM-00252,Sodium Hypochlorite,101.47,L,2026-09-16T02:00:55Z
+CHM-00253,Polyaluminum Chloride,45.79,kg,2026-09-22T08:59:56Z
+CHM-00254,Sodium Hydroxide,138.71,kg,2026-09-21T19:20:27Z
+CHM-00255,Flocculant Polymer,3365.9,g,2026-09-20T13:33:31Z
+CHM-00256,Aluminum Sulfate (Alum),45.31,kg,2026-09-25T23:57:22Z
+CHM-00257,Sodium Hypochlorite,137.8,L,2026-09-13T04:13:37Z
+CHM-00258,Polyaluminum Chloride,227.44,kg,2026-09-14T17:39:43Z
+CHM-00259,Sodium Hydroxide,167.09,L,09/27/2026 05:46 PM
+CHM-00260,Flocculant Polymer,36.82,kg,09/12/2026 01:20 AM
+CHM-00261,Aluminum Sulfate (Alum),52.58,kg,2026-09-06T00:06:12Z
+CHM-00262,Sodium Hypochlorite,107.3,L,2026-09-11T10:58:31Z
+CHM-00263,Polyaluminum Chloride,19.47,L,2026-09-25T16:44:45Z
+CHM-00264,Sodium Hydroxide,71.55,kg,2026-09-13T09:13:32Z
+CHM-00265,Flocculant Polymer,111.71,kg,09/20/2026 11:54 AM
+CHM-00266,Aluminum Sulfate (Alum),170.2,kg,2026-09-27T05:51:14Z
+CHM-00267,Sodium Hypochlorite,106.95,kg,2026-09-06T15:59:22Z
+CHM-00268,Polyaluminum Chloride,148.55,kg,2026-09-14T05:24:26Z
+CHM-00269,Sodium Hydroxide,188.54,kg,2026-09-27 04:58:27
+CHM-00270,Flocculant Polymer,103.86,kg,2026-09-07T01:40:53Z
+CHM-00271,Aluminum Sulfate (Alum),224.51,kg,2026-09-20T19:18:46Z
+CHM-00272,Sodium Hypochlorite,117.57,L,09/20/2026 08:49 AM
+CHM-00273,Polyaluminum Chloride,50.14,kg,09/27/2026 02:58 PM
+CHM-00274,Sodium Hydroxide,204.6,kg,2026-09-05T15:15:12Z
+CHM-00275,Flocculant Polymer,151.03,kg,09/11/2026 04:50 AM
+CHM-00276,Aluminum Sulfate (Alum),161.45,kg,2026-09-01T20:22:22Z
+CHM-00277,Sodium Hypochlorite,68.18,L,2026-09-01T15:05:19Z
+CHM-00278,Polyaluminum Chloride,82.46,kg,2026-09-15T21:32:19Z
+CHM-00279,Sodium Hydroxide,27.84,kg,09/20/2026 11:47 PM
+CHM-00280,Flocculant Polymer,562.7,g,2026-09-24T01:46:14Z
+CHM-00281,Aluminum Sulfate (Alum),52.34,kg,2026-09-19T18:18:54Z
+CHM-00282,Sodium Hypochlorite,139.23,L,2026-09-06T07:59:27Z
+CHM-00283,Polyaluminum Chloride,83.1,L,2026-09-19T13:00:05Z
+CHM-00284,Sodium Hydroxide,199.07,kg,2026-09-05T20:23:39Z
+CHM-00285,Flocculant Polymer,180.99,kg,09/24/2026 07:08 PM
+CHM-00286,Aluminum Sulfate (Alum),125.45,L,2026-09-07T22:30:11Z
+CHM-00287,Sodium Hypochlorite,123.08,L,2026-09-16T23:09:08Z
+CHM-00288,Polyaluminum Chloride,151.06,L,02-09-2026 00:37
+CHM-00289,Sodium Hydroxide,22.68,kg,2026-09-09T09:27:01Z
+CHM-00290,Flocculant Polymer,209.36,kg,2026-09-04T01:38:18Z
+CHM-00291,Aluminum Sulfate (Alum),167.45,kg,2026-09-19 21:16:48
+CHM-00292,Sodium Hypochlorite,89.78,L,2026-09-01T10:00:16Z
+CHM-00293,Polyaluminum Chloride,47.36,kg,26-09-2026 16:05
+CHM-00294,Sodium Hydroxide,185.58,kg,2026-09-22T16:54:26Z
+CHM-00295,Flocculant Polymer,128.47,kg,2026-09-20T17:15:06Z
+CHM-00296,Aluminum Sulfate (Alum),,kg,09/20/2026 05:50 PM
+CHM-00297,Sodium Hypochlorite,17.13,L,2026-09-23T14:56:51Z
+CHM-00298,Polyaluminum Chloride,211.75,kg,2026-09-28T23:24:58Z
+CHM-00299,Sodium Hydroxide,227.24,kg,2026-09-26T15:31:12Z
+CHM-00300,Flocculant Polymer,26.18,kg,09/09/2026 07:50 PM
+CHM-00301,Aluminum Sulfate (Alum),235.26,kg,19-09-2026 08:24
+CHM-00302,Sodium Hypochlorite,186.33,L,2026-09-06T09:13:54Z
+CHM-00303,Polyaluminum Chloride,85.6,kg,2026-09-02 17:31:25
+CHM-00304,Sodium Hydroxide,13.81,kg,2026-09-20 07:19:57
+CHM-00305,Flocculant Polymer,71.67,kg,2026-09-12 07:25:19
+CHM-00306,Aluminum Sulfate (Alum),239.99,kg,2026-09-26T17:22:09Z
+CHM-00307,Sodium Hypochlorite,142.65,L,2026-09-15T14:04:37Z
+CHM-00308,Polyaluminum Chloride,166.65,kg,2026-09-25T08:44:42Z
+CHM-00309,Sodium Hydroxide,19.5,kg,2026-09-23T23:47:40Z
+CHM-00310,Flocculant Polymer,185.1,kg,2026-09-17 04:36:03
+CHM-00311,Aluminum Sulfate (Alum),28.13,kg,2026-09-08T18:50:05Z
+CHM-00312,Sodium Hypochlorite,24.98,L,2026-09-28T16:41:07Z
+CHM-00313,Polyaluminum Chloride,167.05,kg,2026-09-10T23:01:50Z
+CHM-00314,Sodium Hydroxide,51.65,kg,2026-09-09 04:17:32
+CHM-00315,Flocculant Polymer,96.16,kg,2026-09-29T20:03:02Z
+CHM-00316,Aluminum Sulfate (Alum),14.05,kg,2026-09-02T20:26:17Z
+CHM-00317,Sodium Hypochlorite,110.58,L,2026-09-28T12:13:34Z
+CHM-00318,Polyaluminum Chloride,33.41,kg,2026-09-15 08:31:02
+CHM-00319,Sodium Hydroxide,132.67,kg,2026-09-10T11:10:11Z
+CHM-00320,Flocculant Polymer,603.3,g,2026-09-23T08:06:57Z
+CHM-00321,Aluminum Sulfate (Alum),20.88,kg,24-09-2026 06:44
+CHM-00322,Sodium Hypochlorite,141.18,kg,2026-09-13 12:24:06
+CHM-00323,Polyaluminum Chloride,161.45,kg,2026-09-28T21:56:41Z
+CHM-00324,Sodium Hydroxide,58.85,kg,2026-09-07T08:50:40Z
+CHM-00325,Flocculant Polymer,14.98,kg,09/10/2026 04:58 PM
+CHM-00326,Aluminum Sulfate (Alum),123.13,kg,2026-09-02T14:25:43Z
+CHM-00327,Sodium Hypochlorite,102.83,L,2026-09-04T04:29:04Z
+CHM-00328,Polyaluminum Chloride,137.5,kg,2026-09-05T16:10:36Z
+CHM-00329,Sodium Hydroxide,37.67,kg,2026-09-03T11:02:47Z
+CHM-00330,Flocculant Polymer,162.99,kg,2026-09-22T18:28:55Z
+CHM-00331,Aluminum Sulfate (Alum),25.25,kg,2026-09-22T02:02:04Z
+CHM-00332,Sodium Hypochlorite,36.45,L,09/07/2026 12:26 AM
+CHM-00333,Polyaluminum Chloride,97.16,kg,2026-09-02T03:26:30Z
+CHM-00334,Sodium Hydroxide,121.87,kg,2026-09-29 14:42:20
+CHM-00335,Flocculant Polymer,3544.9,g,2026-09-12T09:31:48Z
+CHM-00336,Aluminum Sulfate (Alum),20.4,kg,2026-09-09T14:57:00Z
+CHM-00337,Sodium Hypochlorite,237.68,kg,2026-09-20T12:55:27Z
+CHM-00338,Polyaluminum Chloride,70.53,L,2026-09-16T00:47:52Z
+CHM-00339,Sodium Hydroxide,25.97,L,09/03/2026 06:08 AM
+CHM-00340,Flocculant Polymer,4225.2,g,2026-09-04T15:29:10Z
+CHM-00341,Aluminum Sulfate (Alum),49.59,kg,09/23/2026 07:42 AM
+CHM-00342,Sodium Hypochlorite,208.36,kg,28-09-2026 06:19
+CHM-00343,Polyaluminum Chloride,137.92,kg,2026-09-15T16:19:50Z
+CHM-00344,Sodium Hydroxide,96.87,kg,2026-09-28T08:30:43Z
+CHM-00345,Flocculant Polymer,211.28,kg,2026-09-21 00:38:03
+CHM-00346,Aluminum Sulfate (Alum),66.44,kg,2026-09-17T08:25:15Z
+CHM-00347,Sodium Hypochlorite,116.19,kg,2026-09-27T09:30:13Z
+CHM-00348,Polyaluminum Chloride,87.65,kg,09/28/2026 12:25 PM
+CHM-00349,Sodium Hydroxide,187.83,kg,2026-09-12T07:18:49Z
+CHM-00350,Flocculant Polymer,191.32,kg,14-09-2026 01:41
+CHM-00351,Aluminum Sulfate (Alum),184.0,L,2026-09-11T01:58:14Z
+CHM-00352,Sodium Hypochlorite,51.46,kg,2026-09-28 13:27:27
+CHM-00353,Polyaluminum Chloride,150.73,kg,2026-09-05 11:54:51
+CHM-00354,Sodium Hydroxide,171.83,kg,08-09-2026 00:06
+CHM-00355,Flocculant Polymer,25.6,kg,08-09-2026 07:32
+CHM-00356,Aluminum Sulfate (Alum),142.73,kg,09/03/2026 02:36 AM
+CHM-00357,Sodium Hypochlorite,158.18,L,2026-09-05T06:40:09Z
+CHM-00358,Polyaluminum Chloride,79.74,L,2026-09-29T03:18:19Z
+CHM-00359,Sodium Hydroxide,218.2,kg,12-09-2026 10:25
+CHM-00360,Flocculant Polymer,24.43,kg,2026-09-29T04:26:39Z
+CHM-00361,Aluminum Sulfate (Alum),213.11,kg,2026-09-11 06:10:49
+CHM-00362,Sodium Hypochlorite,146.36,L,2026-09-09 12:26:55
+CHM-00363,Polyaluminum Chloride,145.4,kg,2026-09-18T12:37:14Z
+CHM-00364,Sodium Hydroxide,207.05,kg,2026-09-03T15:13:41Z
+CHM-00365,Flocculant Polymer,207.84,kg,2026-09-24T01:34:22Z
+CHM-00366,Aluminum Sulfate (Alum),111.52,kg,2026-09-24T07:32:48Z
+CHM-00367,Sodium Hypochlorite,142.09,L,2026-09-24T21:10:09Z
+CHM-00368,Polyaluminum Chloride,106.71,kg,30-09-2026 10:26
+CHM-00369,Sodium Hydroxide,180.17,kg,2026-09-22T16:22:51Z
+CHM-00370,Flocculant Polymer,84.75,kg,2026-09-06T18:43:14Z
+CHM-00371,Aluminum Sulfate (Alum),179.34,kg,2026-09-18T00:30:04Z
+CHM-00372,Sodium Hypochlorite,157.04,L,2026-09-03T04:52:29Z
+CHM-00373,Polyaluminum Chloride,24.66,kg,2026-09-13 06:15:26
+CHM-00374,Sodium Hydroxide,115.89,kg,03-09-2026 05:32
+CHM-00375,Flocculant Polymer,172.35,kg,09/11/2026 05:59 AM
+CHM-00376,Aluminum Sulfate (Alum),218.63,kg,2026-09-11T11:13:59Z
+CHM-00377,Sodium Hypochlorite,161.91,L,2026-09-22T13:30:37Z
+CHM-00378,Polyaluminum Chloride,14.41,kg,2026-09-13T21:44:59Z
+CHM-00379,Sodium Hydroxide,104.04,kg,15-09-2026 17:54
+CHM-00380,Flocculant Polymer,175.15,kg,2026-09-02T14:42:28Z
+CHM-00381,Aluminum Sulfate (Alum),135.82,L,2026-09-20T17:52:41Z
+CHM-00382,Sodium Hypochlorite,53.71,kg,2026-09-10T21:43:35Z
+CHM-00383,Polyaluminum Chloride,74.96,kg,2026-09-19T11:10:27Z
+CHM-00384,Sodium Hydroxide,239.2,kg,2026-09-19T10:03:29Z
+CHM-00385,Flocculant Polymer,3987.9,g,2026-09-03T05:44:57Z
+CHM-00386,Aluminum Sulfate (Alum),111.66,kg,2026-09-10T07:52:14Z
+CHM-00387,Sodium Hypochlorite,76.14,L,2026-09-23T09:52:32Z
+CHM-00388,Polyaluminum Chloride,94.17,L,2026-09-20 15:50:31
+CHM-00389,Sodium Hydroxide,124.92,L,2026-09-18T20:59:23Z
+CHM-00390,Flocculant Polymer,2157.4,g,2026-09-11T01:55:24Z
+CHM-00391,Aluminum Sulfate (Alum),73.01,L,2026-09-04T04:50:08Z
+CHM-00392,Sodium Hypochlorite,38.26,L,09/21/2026 08:51 AM
+CHM-00393,Polyaluminum Chloride,87.06,kg,2026-09-15T00:52:34Z
+CHM-00394,Sodium Hydroxide,234.47,kg,2026-09-23T10:52:10Z
+CHM-00395,Flocculant Polymer,1577.7,g,2026-09-09T07:01:05Z
+CHM-00396,Aluminum Sulfate (Alum),89.45,kg,2026-09-08 13:54:32
+CHM-00397,Sodium Hypochlorite,69.22,L,2026-09-24T19:38:11Z
+CHM-00398,Polyaluminum Chloride,210.63,L,2026-09-25T18:39:54Z
+CHM-00399,Sodium Hydroxide,165.84,kg,2026-09-17 01:10:53
+CHM-00400,Flocculant Polymer,92.72,kg,2026-09-12 23:01:05
+CHM-00401,Aluminum Sulfate (Alum),224.75,L,2026-09-05 14:44:42
+CHM-00402,Sodium Hypochlorite,109.16,L,2026-09-23T09:30:57Z
+CHM-00403,Polyaluminum Chloride,162.21,kg,2026-09-22T16:22:52Z
+CHM-00404,Sodium Hydroxide,97.89,L,2026-09-02T00:39:04Z
+CHM-00405,Flocculant Polymer,,kg,2026-09-16T15:02:56Z
+CHM-00406,Aluminum Sulfate (Alum),125.92,kg,2026-09-14 17:54:33
+CHM-00407,Sodium Hypochlorite,99.05,L,2026-09-01T15:03:14Z
+CHM-00408,Polyaluminum Chloride,106.53,kg,2026-09-13T05:23:36Z
+CHM-00409,Sodium Hydroxide,190.76,L,09/29/2026 05:14 AM
+CHM-00410,Flocculant Polymer,125.22,kg,09/26/2026 04:14 PM
+CHM-00411,Aluminum Sulfate (Alum),145.45,L,2026-09-04T21:06:34Z
+CHM-00412,Sodium Hypochlorite,130.72,L,09/09/2026 02:45 PM
+CHM-00413,Polyaluminum Chloride,220.06,kg,2026-09-04T21:44:38Z
+CHM-00414,Sodium Hydroxide,174.29,kg,2026-09-19T10:33:37Z
+CHM-00415,Flocculant Polymer,135.56,kg,10-09-2026 07:52
+CHM-00416,Aluminum Sulfate (Alum),137.92,L,09/25/2026 05:04 AM
+CHM-00417,Sodium Hypochlorite,97.44,L,2026-09-04T01:36:10Z
+CHM-00418,Polyaluminum Chloride,195.8,kg,09/07/2026 01:18 AM
+CHM-00419,Sodium Hydroxide,123.97,L,2026-09-14T07:10:43Z
+CHM-00420,Flocculant Polymer,146.96,kg,2026-09-19T03:30:06Z
+CHM-00421,Aluminum Sulfate (Alum),137.29,kg,2026-09-18T15:49:33Z
+CHM-00422,Sodium Hypochlorite,90.15,L,2026-09-28T22:53:21Z
+CHM-00423,Polyaluminum Chloride,64.81,kg,2026-09-15T15:46:06Z
+CHM-00424,Sodium Hydroxide,143.94,kg,2026-09-23T18:17:06Z
+CHM-00425,Flocculant Polymer,188.3,kg,2026-09-03T11:38:56Z
+CHM-00426,Aluminum Sulfate (Alum),44.88,kg,09/09/2026 12:55 PM
+CHM-00427,Sodium Hypochlorite,140.44,L,2026-09-28T09:21:49Z
+CHM-00428,Polyaluminum Chloride,141.86,kg,2026-09-05T00:32:30Z
+CHM-00429,Sodium Hydroxide,126.39,kg,09/25/2026 07:59 PM
+CHM-00430,Flocculant Polymer,2562.4,g,2026-09-28T08:45:28Z
+CHM-00431,Aluminum Sulfate (Alum),114.37,kg,2026-09-26T06:06:35Z
+CHM-00432,Sodium Hypochlorite,152.41,L,2026-09-05T03:06:52Z
+CHM-00433,Polyaluminum Chloride,180.41,L,09/21/2026 04:43 PM
+CHM-00434,Sodium Hydroxide,24.99,kg,2026-09-05T21:47:42Z
+CHM-00435,Flocculant Polymer,86.58,kg,09/07/2026 01:09 AM
+CHM-00436,Aluminum Sulfate (Alum),201.15,kg,2026-09-27T08:13:39Z
+CHM-00437,Sodium Hypochlorite,184.33,L,2026-09-07T15:57:37Z
+CHM-00438,Polyaluminum Chloride,218.7,kg,18-09-2026 00:08
+CHM-00439,Sodium Hydroxide,137.76,kg,2026-09-23T22:24:16Z
+CHM-00440,Flocculant Polymer,97.84,kg,2026-09-08T15:39:01Z
+CHM-00441,Aluminum Sulfate (Alum),115.39,L,2026-09-05T15:06:55Z
+CHM-00442,Sodium Hypochlorite,62.63,kg,2026-09-01T04:47:20Z
+CHM-00443,Polyaluminum Chloride,185.39,kg,2026-09-24T00:28:49Z
+CHM-00444,Sodium Hydroxide,93.17,L,2026-09-07T02:27:26Z
+CHM-00445,Flocculant Polymer,50.98,kg,2026-09-28T17:23:16Z
+CHM-00446,Aluminum Sulfate (Alum),119.08,kg,2026-09-15T16:10:10Z
+CHM-00447,Sodium Hypochlorite,202.3,L,2026-09-27T20:13:55Z
+CHM-00448,Polyaluminum Chloride,101.92,kg,2026-09-13T17:10:17Z
+CHM-00449,Sodium Hydroxide,128.03,kg,2026-09-30T02:28:06Z
+CHM-00450,Flocculant Polymer,54.24,kg,2026-09-10T14:30:10Z
+CHM-00451,Aluminum Sulfate (Alum),45.19,kg,2026-09-17T15:16:40Z
+CHM-00452,Sodium Hypochlorite,55.54,L,26-09-2026 23:20
+CHM-00453,Polyaluminum Chloride,113.63,kg,2026-09-29T12:11:54Z
+CHM-00454,Sodium Hydroxide,96.69,kg,2026-09-25T09:34:57Z
+CHM-00455,Flocculant Polymer,216.87,kg,2026-09-15T06:39:45Z
+CHM-00456,Aluminum Sulfate (Alum),193.26,kg,2026-09-16T12:21:27Z
+CHM-00457,Sodium Hypochlorite,196.74,kg,2026-09-25T18:09:58Z
+CHM-00458,Polyaluminum Chloride,47.6,kg,03-09-2026 21:53
+CHM-00459,Sodium Hydroxide,91.3,L,2026-09-08T00:30:30Z
+CHM-00460,Flocculant Polymer,1739.4,g,2026-09-28T19:36:32Z
+CHM-00461,Aluminum Sulfate (Alum),122.54,kg,2026-09-21T03:37:23Z
+CHM-00462,Sodium Hypochlorite,70.95,L,2026-09-26T03:41:26Z
+CHM-00463,Polyaluminum Chloride,106.69,kg,2026-09-14T01:42:00Z
+CHM-00464,Sodium Hydroxide,139.65,L,2026-09-02T18:45:06Z
+CHM-00465,Flocculant Polymer,125.88,kg,2026-09-30T08:05:43Z
+CHM-00466,Aluminum Sulfate (Alum),96.62,kg,06-09-2026 06:05
+CHM-00467,Sodium Hypochlorite,121.94,L,2026-09-03T14:50:10Z
+CHM-00468,Polyaluminum Chloride,13.85,kg,2026-09-14T18:14:45Z
+CHM-00469,Sodium Hydroxide,230.94,kg,2026-09-03 18:51:00
+CHM-00470,Flocculant Polymer,62.64,kg,2026-09-02T22:06:39Z
+CHM-00471,Aluminum Sulfate (Alum),30.36,kg,01-09-2026 08:27
+CHM-00472,Sodium Hypochlorite,26.49,L,11-09-2026 12:14
+CHM-00473,Polyaluminum Chloride,150.89,kg,2026-09-28T13:39:59Z
+CHM-00474,Sodium Hydroxide,103.45,kg,2026-09-11 10:30:57
+CHM-00475,Flocculant Polymer,,g,2026-09-23T17:08:58Z
+CHM-00476,Aluminum Sulfate (Alum),131.06,kg,09/20/2026 11:07 PM
+CHM-00477,Sodium Hypochlorite,137.1,L,2026-09-30T20:53:37Z
+CHM-00478,Polyaluminum Chloride,21.52,L,2026-09-15 10:10:39
+CHM-00479,Sodium Hydroxide,105.6,kg,2026-09-24T11:10:19Z
+CHM-00480,Flocculant Polymer,130.44,kg,2026-09-12T21:59:57Z
+CHM-00481,Aluminum Sulfate (Alum),100.09,kg,2026-09-13T17:08:32Z
+CHM-00482,Sodium Hypochlorite,75.54,L,2026-09-21T14:58:24Z
+CHM-00483,Polyaluminum Chloride,94.9,kg,2026-09-19T13:11:39Z
+CHM-00484,Sodium Hydroxide,217.71,kg,2026-09-26T22:07:18Z
+CHM-00485,Flocculant Polymer,199.55,kg,2026-09-24T08:05:57Z
+CHM-00486,Aluminum Sulfate (Alum),232.11,kg,2026-09-12T08:44:34Z
+CHM-00487,Sodium Hypochlorite,27.49,L,2026-09-17T13:35:45Z
+CHM-00488,Polyaluminum Chloride,168.65,kg,2026-09-02T09:13:03Z
+CHM-00489,Sodium Hydroxide,188.52,kg,2026-09-14T07:09:06Z
+CHM-00490,Flocculant Polymer,3030.1,g,2026-09-04T10:28:34Z
+CHM-00491,Aluminum Sulfate (Alum),199.81,kg,2026-09-02 12:21:42
+CHM-00492,Sodium Hypochlorite,111.47,L,2026-09-18 14:58:41
+CHM-00493,Polyaluminum Chloride,199.08,kg,2026-09-21T02:58:30Z
+CHM-00494,Sodium Hydroxide,97.19,kg,26-09-2026 10:18
+CHM-00495,Flocculant Polymer,205.85,kg,2026-09-24T13:58:40Z
+CHM-00358,Polyaluminum Chloride,79.74,L,2026-09-29T03:18:19Z
+CHM-00116,Aluminum Sulfate (Alum),133.08,kg,09/03/2026 03:54 AM
+CHM-00489,Sodium Hydroxide,188.52,kg,2026-09-14T07:09:06Z
+CHM-00279,Sodium Hydroxide,27.84,kg,09/20/2026 11:47 PM
+CHM-00351,Aluminum Sulfate (Alum),184.0,L,2026-09-11T01:58:14Z

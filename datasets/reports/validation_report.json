@@ -1,0 +1,267 @@
+{
+  "generated_at": "2026-11-26T15:33:45.271993+00:00",
+  "datasets": {
+    "sensor_readings.csv": {
+      "record_count": 10000,
+      "expected_record_count": 10000,
+      "record_count_match": true,
+      "columns_match": true,
+      "columns": [
+        "reading_id",
+        "sensor_id",
+        "timestamp",
+        "parameter",
+        "value",
+        "unit"
+      ],
+      "dtypes": {
+        "reading_id": "object",
+        "sensor_id": "object",
+        "timestamp": "object",
+        "parameter": "object",
+        "value": "float64",
+        "unit": "object"
+      },
+      "missing_values": {
+        "reading_id": 0,
+        "sensor_id": 0,
+        "timestamp": 0,
+        "parameter": 0,
+        "value": 252,
+        "unit": 0
+      },
+      "total_missing_cells": 252,
+      "exact_duplicate_rows": 50,
+      "duplicate_ids": 50,
+      "timestamp_analysis": {
+        "formats_detected": {
+          "iso_8601_utc": 6474,
+          "space_datetime": 1533,
+          "us_slash_12h": 1175,
+          "day_first_dash": 818
+        },
+        "unparseable_count": 0
+      },
+      "unit_distribution": {
+        "mg/L": 2002,
+        "pH": 1996,
+        "C": 1623,
+        "m3/h": 1601,
+        "NTU": 1500,
+        "FNU": 498,
+        "L/s": 405,
+        "F": 375
+      },
+      "invalid_measurements": {
+        "ph_out_of_0_14": 17,
+        "negative_turbidity": 14,
+        "negative_chlorine": 25,
+        "negative_flow_rate": 20,
+        "implausible_temperature": 21,
+        "total_invalid": 97
+      },
+      "unique_sensors": 10,
+      "parameter_distribution": {
+        "Flow rate": 2006,
+        "Chlorine residual": 2002,
+        "Turbidity": 1998,
+        "Temperature": 1998,
+        "pH": 1996
+      }
+    },
+    "lab_results.csv": {
+      "record_count": 1000,
+      "expected_record_count": 1000,
+      "record_count_match": true,
+      "columns_match": true,
+      "columns": [
+        "lab_id",
+        "sample_id",
+        "timestamp",
+        "parameter",
+        "value",
+        "unit"
+      ],
+      "dtypes": {
+        "lab_id": "object",
+        "sample_id": "object",
+        "timestamp": "object",
+        "parameter": "object",
+        "value": "float64",
+        "unit": "object"
+      },
+      "missing_values": {
+        "lab_id": 0,
+        "sample_id": 0,
+        "timestamp": 0,
+        "parameter": 0,
+        "value": 14,
+        "unit": 0
+      },
+      "total_missing_cells": 14,
+      "exact_duplicate_rows": 10,
+      "duplicate_ids": 10,
+      "timestamp_analysis": {
+        "formats_detected": {
+          "iso_8601_utc": 631,
+          "space_datetime": 163,
+          "us_slash_12h": 116,
+          "day_first_dash": 90
+        },
+        "unparseable_count": 0
+      },
+      "unit_distribution": {
+        "pH": 253,
+        "mg/L": 250,
+        "C": 206,
+        "NTU": 177,
+        "FNU": 73,
+        "F": 41
+      },
+      "invalid_measurements": {
+        "ph_out_of_0_14": 4,
+        "negative_turbidity": 3,
+        "negative_chlorine": 0,
+        "negative_flow_rate": 0,
+        "implausible_temperature": 0,
+        "total_invalid": 7
+      },
+      "unmatched_sample_count": 39
+    },
+    "chemical_usage.csv": {
+      "record_count": 500,
+      "expected_record_count": 500,
+      "record_count_match": true,
+      "columns_match": true,
+      "columns": [
+        "usage_id",
+        "chemical_name",
+        "quantity",
+        "unit",
+        "timestamp"
+      ],
+      "dtypes": {
+        "usage_id": "object",
+        "chemical_name": "object",
+        "quantity": "float64",
+        "unit": "object",
+        "timestamp": "object"
+      },
+      "missing_values": {
+        "usage_id": 0,
+        "chemical_name": 0,
+        "quantity": 10,
+        "unit": 0,
+        "timestamp": 0
+      },
+      "total_missing_cells": 10,
+      "exact_duplicate_rows": 5,
+      "duplicate_ids": 5,
+      "timestamp_analysis": {
+        "formats_detected": {
+          "iso_8601_utc": 336,
+          "space_datetime": 65,
+          "us_slash_12h": 59,
+          "day_first_dash": 40
+        },
+        "unparseable_count": 0
+      },
+      "unit_distribution": {
+        "kg": 348,
+        "L": 129,
+        "g": 23
+      },
+      "invalid_measurements": {
+        "negative_quantity": 4,
+        "total_invalid": 4
+      }
+    },
+    "equipment_alarms.csv": {
+      "record_count": 200,
+      "expected_record_count": 200,
+      "record_count_match": true,
+      "columns_match": true,
+      "columns": [
+        "alarm_id",
+        "equipment_id",
+        "alarm_type",
+        "severity",
+        "timestamp"
+      ],
+      "dtypes": {
+        "alarm_id": "object",
+        "equipment_id": "object",
+        "alarm_type": "object",
+        "severity": "object",
+        "timestamp": "object"
+      },
+      "missing_values": {
+        "alarm_id": 0,
+        "equipment_id": 0,
+        "alarm_type": 0,
+        "severity": 0,
+        "timestamp": 0
+      },
+      "total_missing_cells": 0,
+      "exact_duplicate_rows": 3,
+      "duplicate_ids": 3,
+      "timestamp_analysis": {
+        "formats_detected": {
+          "iso_8601_utc": 126,
+          "space_datetime": 27,
+          "us_slash_12h": 34,
+          "day_first_dash": 13
+        },
+        "unparseable_count": 0
+      }
+    },
+    "maintenance_logs.csv": {
+      "record_count": 100,
+      "expected_record_count": 100,
+      "record_count_match": true,
+      "columns_match": true,
+      "columns": [
+        "maintenance_id",
+        "equipment_id",
+        "activity",
+        "timestamp",
+        "status"
+      ],
+      "dtypes": {
+        "maintenance_id": "object",
+        "equipment_id": "object",
+        "activity": "object",
+        "timestamp": "object",
+        "status": "object"
+      },
+      "missing_values": {
+        "maintenance_id": 0,
+        "equipment_id": 0,
+        "activity": 0,
+        "timestamp": 0,
+        "status": 3
+      },
+      "total_missing_cells": 3,
+      "exact_duplicate_rows": 2,
+      "duplicate_ids": 2,
+      "timestamp_analysis": {
+        "formats_detected": {
+          "iso_8601_utc": 70,
+          "space_datetime": 16,
+          "us_slash_12h": 6,
+          "day_first_dash": 8
+        },
+        "unparseable_count": 0
+      }
+    }
+  },
+  "referential_checks": {
+    "alarm_to_maintenance_equipment": {
+      "alarm_equipment_count": 8,
+      "maintenance_equipment_count": 8,
+      "maintenance_equipment_without_alarms": [],
+      "all_maintenance_equipment_present_in_alarms": true
+    }
+  },
+  "overall_status": "PASS"
+}

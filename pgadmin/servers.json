@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "AquaMonitor PostgreSQL",
+      "Group": "AquaMonitor",
+      "Host": "db",
+      "Port": 5432,
+      "MaintenanceDB": "aquamonitor",
+      "Username": "aquamonitor_user",
+      "SSLMode": "prefer"
+    }
+  }
+}
